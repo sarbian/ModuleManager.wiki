@@ -9,7 +9,7 @@ You can control how module manager applies patches through these six directives,
 * :FOR[_modname_]
 * :AFTER[_modname_]
 * :LAST[_modname_]
-* :FINAL 
+* :FINAL (Final is typically frowned upon due to being unable to edit afterwards)
 
 Patches are applied in the following order:
 1. Nodes with no operator ('insert') are loaded by the KSP GameDatabase first.
