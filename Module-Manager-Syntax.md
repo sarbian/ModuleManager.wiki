@@ -154,7 +154,7 @@ Obviously wildcards, * indexes, and other stuff aren't available. Just the value
 
 ### Edit  - @
 
-Edits the node or value in place. The order *will not change* (new since 2.0.9 ish). 
+Edits the node or value in place if it exists. The order *will not change* (new since 2.0.9 ish). 
 
 For nodes, all options are available to select the node, including indexes, * index, HAS, and wildcards in the name. If there are multiple matches and the index is not supplied, this will edit the first match. 
 
@@ -212,7 +212,7 @@ Here are some useful regexes:
 
 ### Copy - + or $
 
-Copy behaves identically to Edit, however rather than editing the node or value, it creates a full copy of it. It will always put the copy at the end of the list.
+Copy behaves identically to Edit, however rather than editing the node or value, it creates a full copy of it, assuming it exists. It will always put the copy at the end of the list.
 
 Note that for parts, you must always give the part a new name or it's a bit pointless.
 
@@ -235,7 +235,7 @@ The above would give us a copy of myPartName (presumably an engine in this case,
 
 ### Delete - ! or -
 
-Delete a node or value. The order of everything afterward will obviously drop back one step.
+Delete a node or value if it exists. The order of everything afterward will obviously drop back one step.
 
 For nodes, all options are available to select the node, including indexes, * index, HAS, and wildcards in the name. If there are multiple matches and the index is not supplied, this will default to again to all nodes.
 
@@ -270,7 +270,7 @@ Note that you still need to use { and } for nodes, and a dummy value for values.
 
 ### Edit-or-Create - %
 
-This will edit the value it exists, otherwise, it will create new value as though this was an insert.
+This will edit the value if it exists, otherwise, it will create new value as though this was an insert.
 
 For existing nodes this will be identical to edit if the node exists, otherwise, it will create an empty node, named as per the node name, and run it through the patch. Obviously, because of the insert part, wildcards aren't allowed because the result wouldn't make sense. *this is not flagged as an error in the current build for nodes*;
 
