@@ -10,6 +10,7 @@ This document uses the following conventions:
 
 value = any modName
 
+###### These errors originate from [ProtoPatchBuilder.cs](https://github.com/sarbian/ModuleManager/blob/master/ModuleManager/Patches/ProtoPatchBuilder.cs)
 
 ***
 
