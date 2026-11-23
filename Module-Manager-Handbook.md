@@ -36,7 +36,7 @@ Keep in mind the following nomenclatures:
 - Additional
   - `&` or `,` for "AND"
   - `|` for "OR"
-  - `:Final` forces the patch to be applied lastly (in case multiple files edit the same node)
+  - `:Final` forces the patch to be applied lastly (in case multiple files edit the same node, see [Patch Ordering](Patch-Ordering))
 
 _Note that HAS blocks currently do not support the usage of OR or |. Situations where a patch needs to apply to two seperate requirements will require two seperate patches._
 
